@@ -48,11 +48,11 @@ This will run offline instrumentation on the same project
 1.  Ensure that file  **build.gradle** is referencing the **jacoco_offline.gradle** file.
 ![build.gradle referencing jacoco_offline.gradle](https://github.com/h8MyJob/PowerMockJacocoDemo/blob/master/wiki_image/build_gradle_jacoco_offline_selected.jpg)
 
-2. Run command `gradle clean & gradle createOfflineInstrTestCoverageReport & gradle jacocoTestReport`
+2. Run command `gradle clean & gradle createOfflineTestCoverageReport & gradle jacocoTestReport`
 - `gradle clean` will wipe out any previous gradle execution artifacts
-- `gradle createOfflineInstrTestCoverageReport` will create offline instrumentation, change order of classpath, generate .exec file
+- `gradle createOfflineTestCoverageReport` will create offline instrumentation, change order of classpath, generate .exec file
 - `gradle jacocoTestReport` will run test and generate jacoco report based on previously generated .exec file
-- **_Alternatively:_** `gradle jacocoTestReport -x test` can be used to skip over some steps possibly covered by `gradle createOfflineInstrTestCoverageReport` 
+- **_Alternatively:_** `gradle jacocoTestReport -x test` can be used to skip over some steps possibly covered by `gradle createOfflineTestCoverageReport` 
 
 ### Output
 * Notice there are no alerts of execution data mismatch
@@ -62,7 +62,7 @@ This will run offline instrumentation on the same project
 ![jacoco html report](https://github.com/h8MyJob/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_offline_html_report.jpg)
 
 ## Alternative Usage
-* It is possible to run just two tasks: `gradle clean & gradle createOfflineInstrTestCoverageReport`
+* It is possible to run just two tasks: `gradle clean & gradle createOfflineTestCoverageReport`
 * This is possible because of a snippet of the script `html(destdir: "$buildDir.path/reports/jacocoHtml")` that is commented
 * That snippet of code needs to be uncommented before usage. However, keep in mind that the script currently does not account for file exclusion -- this is taken care of by *jacocoTestReport* task.
 
