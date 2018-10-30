@@ -73,3 +73,4 @@ This will run offline instrumentation on the same project
 - https://github.com/powermock/powermock-examples-maven/tree/master/jacoco-offline
 - https://automated-testing.info/t/jacoco-offline-instrumentations-for-android-gradle/20121
 - https://stackoverflow.com/questions/41370815/jacoco-offline-instrumentation-gradle-script/42238982#42238982
+- https://groups.google.com/forum/#!msg/jacoco/5IqM4AibmT8/-x5w4kU9BAAJ
