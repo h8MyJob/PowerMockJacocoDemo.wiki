@@ -30,7 +30,7 @@ It’s a well-known issue and more can be found at the powermock github [PowerMo
 ## Jacoco On-the-fly Instrumentation
 This is jacoco default setup for instrumentation and will reproduce the issue
 1.  Ensure that file  **build.gradle** is referencing the **jacoco.gradle** file.
-![gradle jacoco.gradle selected](https://github.disney.com/FIGAH001/PowerMockJacocoDemo/blob/master/wiki_image/build_gradle_jacoco_selected.jpg)
+![gradle jacoco.gradle selected](https://github.com/h8MyJob/PowerMockJacocoDemo/blob/master/wiki_image/build_gradle_jacoco_selected.jpg)
 
 2.  Run command `gradle clean & gradle jacocoTestReport`
 - `gradle clean` will wipe out any previous gradle execution artifacts
@@ -38,15 +38,15 @@ This is jacoco default setup for instrumentation and will reproduce the issue
 
 ### Output
 * Notice the two files, _**Configuration.java**_ & _**Lamda.java**_ that, do not have the proper execution data.
-![Command Line on-the-fly result](https://github.disney.com/FIGAH001/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_ont_the_fly_command_line_result.jpg)
+![Command Line on-the-fly result](https://github.com/h8MyJob/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_ont_the_fly_command_line_result.jpg)
 
 * Consequently the two files will display as **0%** coverage in the jacoco report.
-![jacoco on-the-fly html report](https://github.disney.com/FIGAH001/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_on_the_fly_html_report.jpg)
+![jacoco on-the-fly html report](https://github.com/h8MyJob/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_on_the_fly_html_report.jpg)
 
 ## Jacoco Offline Instrumentation
 This will run offline instrumentation on the same project
 1.  Ensure that file  **build.gradle** is referencing the **jacoco_offline.gradle** file.
-![build.gradle referencing jacoco_offline.gradle](https://github.disney.com/FIGAH001/PowerMockJacocoDemo/blob/master/wiki_image/build_gradle_jacoco_offline_selected.jpg)
+![build.gradle referencing jacoco_offline.gradle](https://github.com/h8MyJob/PowerMockJacocoDemo/blob/master/wiki_image/build_gradle_jacoco_offline_selected.jpg)
 
 2. Run command `gradle clean & gradle createOfflineInstrTestCoverageReport & gradle jacocoTestReport`
 - `gradle clean` will wipe out any previous gradle execution artifacts
@@ -56,10 +56,10 @@ This will run offline instrumentation on the same project
 
 ### Output
 * Notice there are no alerts of execution data mismatch
-![jacoco offline command line](https://github.disney.com/FIGAH001/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_offline_command_line_result.jpg)
+![jacoco offline command line](https://github.com/h8MyJob/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_offline_command_line_result.jpg)
 
 * Notice the increase and accurate coverage for files _**Configuration.java**_ and _**Lamda.java**_ in the jacoco html report
-![jacoco html report](https://github.disney.com/FIGAH001/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_offline_html_report.jpg)
+![jacoco html report](https://github.com/h8MyJob/PowerMockJacocoDemo/blob/master/wiki_image/jacoco_offline_html_report.jpg)
 
 ## Alternative Usage
 * It is possible to run just two tasks: `gradle clean & gradle createOfflineInstrTestCoverageReport`
